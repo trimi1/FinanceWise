@@ -148,12 +148,3 @@ docker compose up --build
 - **Chatbot IA** : `POST /financewise/advices`
 - **Logs** : `GET /financewise/logs`, `GET /financewise/users/{userEmail}/logs`
 
----
-
-## Auteurs
-
-Projet réalisé par :
-- **Alexandre Maghe** — Analyste, Développeur full-stack
-- **Mirko Manca** — Analyste, Développeur full-stack
-- **Leutrim Ahmetaj** — Analyste, Développeur full-stack
-
