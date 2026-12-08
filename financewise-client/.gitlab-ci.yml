@@ -1,0 +1,19 @@
+stages :
+  - deploy
+
+variables :
+  DOCKER_HOST: "tcp://www.studentfinancialwise.be:2376"  
+
+deploy :
+  stage: deploy
+  image: docker:27-cli
+  only:
+  - main
+
+  script:
+    - echo "Building docker image..."
+    - docker stop deploy-nginx-server-web || true
+    - docker rm deploy-nginx-server-web  || true
+    - docker build -t deploy-nginx-server-web  .
+    - docker run -d --network financewise-network -p 80:80 -p 443:443 --name deploy-nginx-server-web deploy-nginx-server-web
+

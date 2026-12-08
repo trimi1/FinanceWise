@@ -1,0 +1,23 @@
+services:
+  vite-app:
+    image: deploy-vite-app-using-nginx
+    container_name: my-vite-app
+    build:
+      context: .  # Répertoire où se trouve votre Dockerfile
+    expose:
+      - 3536  
+    ports:
+      - "80:80"    # Mappe le port 80 du conteneur vers le port 80 de l'hôte
+      - "443:443"  # Mappe le port 443 du conteneur vers le port 443 de l'hôte
+      - "8483:8483"
+    volumes:
+      - ./certs:/etc/nginx/certs:ro
+  
+    environment:
+      - VITE_APP_HOST=www.studentfinancialwise.be
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

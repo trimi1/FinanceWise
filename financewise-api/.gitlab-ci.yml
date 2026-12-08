@@ -1,0 +1,45 @@
+stages :
+  - build
+  - dockerize
+  - deploy
+
+variables:
+  GRADLE_OPTS: "-Dorg.gradle.daemon=false"
+  DOCKER_HOST: "tcp://www.studentfinancialwise.be:2376"
+
+build :
+  stage : build
+  script :
+    - echo "Building the application..."
+    - chmod +x ./gradlew
+    - ./gradlew -p api clean build
+  artifacts:
+    paths:
+    - api/build/libs/*.jar
+
+dockerize :
+  stage: dockerize
+  image: docker:27-cli
+  script:
+    - echo "Building docker image..."
+    - docker stop deploy-spring-boot-api || true
+    - docker rm deploy-spring-boot-api || true
+    - docker build -t deploy-spring-boot-api .
+  only:
+    - main
+  needs:
+    - job: build
+
+deploy :
+  stage : deploy
+  image: docker:27-cli
+  script :
+    - echo "Deploying the application..."
+    - docker run -d --network financewise-network -p 8443:8443 --name deploy-spring-boot-api deploy-spring-boot-api
+    # Décocher les lignes ci-dessous pour arrêter et supprimer le container
+    #- docker stop deploy-spring-boot-api || true
+    #- docker rm deploy-spring-boot-api || true
+  only:
+    - main
+  needs:
+    - job: dockerize

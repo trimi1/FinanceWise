@@ -1,0 +1,1503 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow: hidden;
+    background-image: url("../icon/bg-white.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.9;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 10vh;
+    border-bottom: 2px solid white;
+    background-color: #11101D;
+}
+
+header li {
+    gap: 1em;
+}
+
+header li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.5em;
+}
+
+header div {
+    width: 50%;
+}
+
+header div a {
+    font-size: 1.5em;
+}
+
+header h2 {
+    height: 100%;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    height: 80vh;
+    width: 100%;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 10vh;
+    width: 100%;
+}
+
+footer h2 {
+    margin: 0;
+}
+
+.scroll {
+    max-height: 80%;
+    overflow-y: auto;
+}
+
+aside {
+    width: 12%;
+    height: 90vh;
+    flex-direction: column;
+}
+
+aside h2 {
+    font-size: 1.5em;
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+    color: white;
+}
+
+.aside-ul {
+    display: flex;
+    flex-direction: column;
+    width: 99%;
+    height: 100%;
+    margin: 0%;
+    padding: 0;
+    text-align: center;
+}
+
+aside ul li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 1.3em;
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+    height: 8%;
+    width: 85%;
+    margin-left: 0.5em;
+    margin-right: 0.5em;
+}
+
+aside ul li a {
+    display: flex;
+    align-items: center;
+    color: white;
+    width: 90%;
+    height: 100%;
+    text-align: start;
+}   
+
+aside ul li i {
+    font-size: 1.3em;
+    width: 10%;
+}
+
+aside ul li:hover,
+aside ul li:hover a,
+aside ul li:hover i {
+    transform: scale(1.05);
+    color: #29BB75;
+}
+
+i {
+    display: flex;
+    color: white;
+    font-size: 2em;
+} 
+
+.hidden-menu-aside {
+    margin-top: 1em;
+    margin-right: 7%; 
+    width: 3em;
+    height: 80%;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.aside-hidden-ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0%;
+}
+
+.aside-hidden-ul li {
+    margin: 0;
+}
+
+.aside-hidden-ul li i {
+    width: 100%;
+    padding: 0;
+}
+
+section {
+    width: 88%;
+}
+
+article {
+    height: 70%;
+    margin: 5%;
+    background-color: white;
+}
+
+article h2, article h3 {
+    margin: 1% 5% 1% 5%;
+}
+
+.box-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.box-login-register {
+    display: flex;
+    flex-direction: column;
+    padding-top: 2em;
+    background-color: white;
+    height: 75%;
+    width: 65%;
+    border-radius: 10px;
+}
+
+.box-form-login-register {
+    display: flex;
+    width: 100%;
+    justify-content: start;
+}
+
+.box-login-register:hover {
+    box-shadow: 0px 4px 10px rgba(255, 255, 255, 0.8), 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transform: scale(1.05);
+}
+
+.box-form-selected {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3em;
+}
+
+.select-btn-form {
+    display: none;
+}
+
+.select-btn-label {
+    background-color: white;  
+    width: 20%;
+    color: black;               
+    border: 2px solid black; 
+    border-radius: 20px;        
+    padding: 5px 10px;         
+    font-family: Arial, sans-serif; 
+    font-size: 1.5em;            
+    cursor: pointer;            
+    text-align: center;         
+    transition: all 0.3s ease;
+    display: inline-block;      
+    margin: 0 5px;
+}
+
+.select-btn-label:hover {
+    background-color: #11101D;
+    color: white;
+}
+
+.select-btn-form:checked + .select-btn-label {
+    background-color: #11101D; 
+    color: white;             
+    border: 2px solid #11101D; 
+    transform: scale(1.05);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.box-auth-register {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #11101D;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 95%;
+    gap: 1em;
+}
+
+form label {
+    width: 80%;
+    font-size: 1.5em;
+    gap: 0.5em;
+}
+
+form div {
+    margin: 0%;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+label div, label select {
+    margin-top: 2%;
+    gap: 0.5em;
+}
+
+label div i {
+    font-size: 1.2em;
+}
+
+#tow-label-one-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 80%;
+}
+
+#tow-label-one-row label {
+    max-width: 45%;
+}
+
+input {
+    font-size: 1.1em;
+}
+
+input::placeholder {
+    opacity: 1;
+}
+
+#id-input-advice {
+    width: 100%;
+    height: 7vh;
+    border-radius: 3vh;
+    font-size: 1.2em;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 2em;
+    color: white;
+    background-color: #282733;
+}
+
+.text-style-arial-helvetica-sans-serif {
+    font-size: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.2em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container-table {
+    height:60%;
+}
+
+.container-table-friends {
+    max-height: 90%;
+}
+
+#container-table, .container-table-friends {
+    min-width: 100%;
+    overflow-y: auto;  
+    overflow-x: hidden;
+}
+
+table {
+    width: 85%;
+    height: auto;
+    border-collapse: collapse;
+    font-size: 1.2em;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 5%;
+    background-color: #11101D;
+    color: white;
+}
+
+thead {
+    top: 0;
+    z-index: 10;  
+    position: sticky; 
+    background-color: #1e1e2f;
+    color: white;  
+}
+
+th, td {
+    padding: 12px 15px;
+}
+
+tr, th {
+    border-bottom: 2px solid black;
+}
+
+td {
+    width: 5%;
+}
+
+td input {
+    width: 100%;
+}
+
+td a {
+    color: #FF4C4C;
+}
+  
+th {
+    background-color: #1e1e2f;
+    font-weight: bold;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #1e1e2f;
+    color: white;
+}
+
+tr:hover {
+    background-color: #333;
+}
+
+.mtp-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 70%;
+}
+
+.is-flex {
+    display: flex;
+}
+
+.is-flex-direction-row {
+    flex-direction: row;
+}
+
+.is-flex-direction-column {
+    flex-direction: column;
+}
+
+.is-justify-content-space-around {
+    justify-content: space-around;
+}
+
+.is-justify-content-space-between {
+    justify-content: space-between;
+}
+
+.is-justify-content-center {
+    justify-content: center;
+}
+
+.is-align-items-center {
+    align-items: center;
+}
+
+.is-align-items-start {
+    align-items: start;
+}
+
+.box-parameter {
+    display: flex;
+    flex-wrap: wrap; /* Permet aux éléments de passer sur plusieurs lignes */
+    align-items: center;
+    justify-content: space-between;
+    height: auto; 
+    max-width: 83%;
+    margin: 0.5em 5% 0.5em 5%;
+    padding: 1em;
+    border-radius: 8px; /* Arrondit les coins */
+    background-color: #1e1e2f;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    color: white;
+    font-family: 'Arial', sans-serif; /* Police moderne */
+    gap: 2em;
+}
+
+.box-parameter > * {
+    flex: 1; /* S'assure que les éléments occupent un espace égal */
+    min-width: 30%; /* Largeur minimale pour éviter les chevauchements */
+}
+
+.box-navigation-parameter {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    width: 100%;
+}
+
+.selector {
+    flex: none; /* Empêche de s’étirer */
+    padding: 10px 15px; /* Espace intérieur */
+    color: #11101D;
+    background-color: white; /* Couleur de fond claire */
+    border: 1px solid #ddd; /* Bordure légère */
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer;
+    width: 100%; /* Prend toute la largeur */
+    height: auto; /* Ajuste la hauteur automatiquement */
+    font-size: 1em;
+    margin-bottom: 15px; /* Ajoute un espace entre les éléments */
+    transition: all 0.3s ease; /* Animation pour un effet fluide */
+}
+
+.selector:hover {
+    background-color: #e0e0e0;
+}
+
+.container-reaserch {
+    display: grid; /* Active Grid */
+    grid-template-columns: 60% 40%; /* Définit une grille avec 2 colonnes : 80% et 20% */
+    width: 100%; /* Prend toute la largeur */
+}
+
+.research-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #29BB75; /* Couleur du bouton */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    gap: 0.5em;
+}
+
+.box {
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.box-result-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    gap: 1em;
+}
+
+.box-result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    align-self: center;
+    height: 50%;
+    width: 50%;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+
+.box:hover, .box:focus, .box-profile:hover, .box-result:hover {
+    background-color: #11101D;
+    color: white;
+    transform: scale(1.05);
+}
+
+.box-questions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    padding: 0.5em;
+    font-size: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box-questions input:checked {
+    accent-color: limegreen;
+}
+
+.validate-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 30%;
+    cursor: pointer;
+    background-color: white;
+}
+
+.validate-box:hover, .validate-box:focus, .validate-box:hover i {
+    background-color: #11101D;
+    color: white;
+}
+
+
+.box-profile {
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    width: 50%;
+    height: 30vh;
+    padding: 2em;
+    background-color: #11101D;
+    color: white;
+}
+
+.box-profile p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1em;
+}
+
+.box-profile strong, h2 strong {
+    color: #007BFF;
+}
+
+.color-light-grey {
+    background-color: #D9D9D9;
+}
+
+.bg-blue-heavy {
+    background-color: #11101D;
+}
+
+.bg-white-light {
+    background-color: #D9D9D9 !important;
+}
+
+.text-White {
+    color : white;
+}
+
+.text-black {
+    color: black;
+}
+
+.text-orange {
+    color: #FFA500;
+}
+
+.text-red {
+    color: red !important;
+}
+
+.text-red-light {
+    color: #F95050FF !important;
+}
+
+.text-salmon {
+    color: lightsalmon !important; 
+}
+
+.text-green {
+    color: #29BB75 !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.border-bottom-white {
+    border-bottom: 2px solid white;
+}
+
+.border-bottom-red {
+    border-bottom: 2px solid red !important;
+}
+
+.border-bottom-blue {
+    border-bottom: 2px solid #2D24D5;
+}
+
+.border-bottom-green {
+    border-bottom: 2px solid #29BB75;
+}
+
+.borderBlack {
+    border : 2px solid black;
+}
+
+.borderRed {
+    border: 2px solid red;
+}
+
+.box-input-password {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+.box-input-password input {
+    width: 100%;
+    text-align: left;
+    flex: 1;
+}
+
+.box-input-password img {
+    margin-right: 1em;
+}
+
+form label div img:hover {
+    width : 1.5em;
+    height : 1.5em;
+}
+
+.inputButton {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.container-fix-height-width {
+    max-width: 100%;
+    max-height: 75vh;
+}
+
+#container-grid-2E-2L {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes de largeur égale */
+    grid-template-rows: repeat(2, auto);  /* 2 lignes */
+    gap: 10px; /* Espace entre les articles */
+    align-items: center;
+    height: 80%;
+    width: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.marginL1 {
+    margin-left: 1%;
+}
+
+.marginL5 {
+    margin-left: 5%;
+}
+
+.marginR1 {
+    margin-right: 1%;
+}
+
+.marginR5 {
+    margin-right: 5%;
+}
+
+.marginT2 {
+    margin-top: 2%;
+}
+
+.margin-2 {
+    margin: 2%;
+}
+
+/* Ajoute un espace pour l'icône du chatbot : Conseiller */
+.padding-0-5EM {
+    padding: 0.5em;
+}
+
+.rounded2vh {
+    border-radius: 2vh;
+}
+
+.height-70 {
+    height: 70%;
+}
+
+.height-100 {
+    height: 100%;
+}
+
+.width2 {
+    width: 2%;
+}
+
+.width80 {
+    width: 80%;
+}
+
+.width85 {
+    width: 85%;
+}
+
+.width100 {
+    width: 100%;
+}
+
+.text-size-1-5 {
+    font-size: 1.5em;
+}
+
+.text-end {
+    text-align: end;
+}
+
+.whiteBorderSolid2{
+    border: 2% solid white;
+}
+
+.btnWhite {
+    background-color: white;  /* Couleur de fond bleue */
+    width: 40%;
+    color: black;               /* Couleur du texte en blanc */
+    border: 2px solid black; /* Bordure blanche avec une légère transparence */
+    border-radius: 20px;        /* Coins arrondis pour l'effet ovale */
+    padding: 5px 10px;         /* Espacement intérieur pour le texte */
+    font-family: Arial, sans-serif; /* Police classique */
+    font-size: 16px;            /* Taille du texte */
+    cursor: pointer;            /* Curseur en forme de main */
+    outline: none;              /* Retire le contour par défaut au focus */
+    display: inline-block;      /* Assure un comportement de type bloc pour les dimensions */
+    transition: background-color 0.3s ease; /* Transition pour les effets */
+}
+
+ .btnWhite:hover {
+    background-color: #11101D;
+    color: white;
+    border: 2px solid #007BFF;
+}
+
+.btnWhite:active {
+    background-color: #3249B7;  /* Couleur encore plus foncée au clic */
+}
+
+.error-text {
+    color: #FF4C4C;
+    background-color: white;
+    padding: 0.8em;
+    border-radius: 8px;
+    font-size: 1.2em;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    margin: 0.5em 5% 0.5em 5%;
+    width: 82%;
+}
+
+#id-edition, #edit-confirm {
+    user-select: none;
+}
+
+.box-edit-confirm {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 85%;
+    margin: 5%;
+    margin: 0 2% 2% 2%
+}
+
+#edit-confirm button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5em;
+    background-color:#11101D;
+}
+ 
+#edit-confirm h2 {
+    padding-right: 0.5em;
+    color: white;
+}
+
+#edit-confirm button:hover {
+    cursor: pointer;
+    scale: 1.05;
+    box-shadow: 0 0 15px 4px rgba(255, 255, 255, 0.9);
+}
+
+
+
+#edit-confirm button:disabled {
+    cursor: not-allowed;
+}
+
+td input[type="text"] {
+    min-width: 20vh;
+}
+
+td input[type="text"]:focus {
+    min-width: 25vh;
+}
+
+#name-project-link {
+    width: 12%;
+    gap: 1.5em;
+}
+
+#name-project-link:hover, #id-edition:hover, #id-edition-icon:hover, #img-add:hover, #img-graph-dep:hover, i:hover,
+aside h2:hover {
+    cursor: pointer; 
+}
+
+.modal, .overlay {
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+}
+
+.overlay {
+    background: rgba(49,49,49,0.8);
+}
+
+.modal-content {
+    position: relative;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 1.4;
+    background: #f1f1f1;
+    padding: 14px 28px;
+    border-radius: 3px;
+    max-width: 600px;
+    min-width: 300px;
+}
+
+.profile-page {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.box p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.box strong {
+    color: #007BFF;
+}
+
+.marginB0 {
+    margin-bottom: 0;
+}
+
+/*ajout par Leutrim pour aside logs*/
+.alone-log:hover, .alone-log:hover a, .alone-log:hover i {
+    transform: scale(1.05);
+    color: #dcb324;
+}
+
+.box-quizz-return-validate {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3em;
+    width: 100%;
+}
+
+.bottom {
+    text-align: center;
+    justify-self: flex-end;
+}
+
+.bottom strong:hover {
+    cursor: pointer;
+}
+
+.font-size-6vh {
+    font-size: 6vh;
+}
+
+.color-i-graphe {
+    color: #00fff7
+}
+
+.user-chat-i {
+    color: black;
+    margin-right: 0.8em;
+}
+
+.box-logs {
+    width: 85%;
+    height: 70%;
+    margin: 2% 5% 0 5%;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.thead-visible {
+    display: none !important;
+}
+
+.no-interaction {
+    opacity: 0.5;
+}
+
+.active {
+    color: #29BB75 !important;
+}
+
+@media only screen and (max-width : 1400px)  {
+
+    aside {
+        width: 15%;
+        height: 90vh;
+        padding-top: 0.2em;
+        padding-bottom: 0.4em;
+    }
+
+    .hidden-menu-aside {
+        margin-top: 1em;
+        margin-right: 7%; 
+        width: 2em;
+        height: 80%;
+    }
+
+    aside h2 {
+        max-height: 5vh;
+        font-size: 1em;
+        padding: 0.1em;
+        margin: 0.3em;
+        text-align: center;
+    }
+
+    .aside-ul {
+        gap: 1em;
+        width: 100%;
+        height: 100%;
+        padding-top: 1em;
+    }
+
+    .aside-hidden-ul {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        height: 100%;
+        width: 100%;
+        padding: 0;
+        margin: 0%;
+    }
+
+    .aside-hidden-ul li {
+        margin: 0;
+    }
+
+    .aside-hidden-ul li i {
+        width: 100%;
+        padding: 0;
+    }
+
+    aside ul li {
+        width: 90%;
+        height: 5%;
+        margin-left: 0.5em;
+        margin-right: 0.5em;
+    }
+
+    aside ul li a {
+        width: 75%;
+        font-size: 0.8em;
+    }
+
+    aside ul li i {
+        font-size: 1em;
+    }
+
+    aside ul li {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5em;
+    }
+
+    section {
+        width: 85%;
+    }
+
+    #container-grid-2E-2L {
+        margin-left: 0.2em;
+        gap: 0.2em;
+    }
+
+    article {
+        margin: 2%;
+    }
+
+    article h2 {
+        font-size: 1.3em;
+    }
+
+    .box {
+        height: 85%;
+        width: 95%;
+    }
+
+    .box:hover, .box:focus {
+        transform: scale(1.02);
+    }
+
+    .box-parameter {
+        padding: 0.7em;
+        gap: 0.5em;
+    }
+
+    .validate-box h2 {
+        font-size: 1.3em;
+    }
+
+    #name-project-link {
+        width: 15%;
+    }
+
+    .box-login-register {
+        height: 90%;
+        width: 80%;
+        margin-top: 1em;
+        padding-top: 1em;
+    }
+
+    .box-form-login-register {
+        justify-content: space-around;
+        gap: 0.1em;
+    }
+
+    .box-input-password {
+        margin: 0;
+    }
+
+    form label {
+        gap: 0.1em;
+    }
+
+    .bottom {
+        margin: 0.5em;
+    }
+
+    .btnWhite {
+        margin-top: 2%;
+    }
+
+    .box-edit-confirm {
+        margin: 0 2% 2% 2%
+    }
+
+    #edit-confirm div:hover {
+        margin-top: 0.5em;
+        margin-bottom: 1em;
+        border: 0;
+        border-radius: 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        border-bottom: 2px solid black;
+        height: 80%;
+    }
+
+    #edit-confirm div:hover h2, #edit-confirm div:hover i {
+        margin: 0;
+    }
+
+    td input[type="text"] {
+        min-width: 20vh;
+    }
+
+    td input[type="text"]:focus {
+        min-width: 25vh;
+    }
+}
+
+@media only screen and (max-width: 780px) {
+    /* Permet de cacher un élément uniquement si on est en mode responsive */
+    .responsive-hidden {
+        display: none;
+    }
+
+    header {
+        height: 10vh;
+        color: white;
+    }
+
+    #name-project-link {
+        width: 40%;
+    }
+
+    header div a {
+        width: 100% !important;
+        border: none;
+    }
+
+    #name-project-link {
+        gap: 0.3em;
+    }
+
+    header li {
+        gap: 0.3em;
+    }
+
+    header div a, header li a {
+        font-size: 1.2em;
+    }
+
+    header div i, header li i {
+        font-size: 1.5em;
+    }
+
+    aside {
+        width: 100%;
+        height: 80%;
+        padding-top: 0.2em;
+        padding-bottom: 0.4em;
+    }
+
+    aside h2 {
+        max-height: 5vh;
+        font-size: 1em;
+        padding: 0.1em;
+        margin: 0.3em;
+        text-align: center;
+    }
+
+    .aside-ul {
+        flex-wrap: wrap;
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+        margin: 0%;
+        padding: 0;
+    }
+
+    aside ul li {
+        flex: 1 1 40%;
+        width: 100%;
+        height: 10%;
+        align-items: center;
+    }
+
+    aside ul li i {
+        font-size: 1.1em;
+    }
+
+    aside ul li a {
+        width: 80%;
+        font-size: 0.9em;
+    }
+
+    .hidden-menu-aside {
+        margin-right: 0; 
+    }
+
+    .aside-hidden-ul {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+    }
+
+    /* Ajoute de l'espace extérieur à gauche pour les liens du menu*/
+    .aside-hidden-ul li {
+        margin-left: 0.2em;
+    }
+
+    /* Ajoute de l'espace à droite des icons pour le menu caché (Responsive)*/
+    .aside-hidden-ul li i {
+        width: 100%;
+        padding: 0 0.4em 0 0;
+    }
+
+    main {
+        flex-direction: row !important;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    .select-btn-label {
+        width: 40%;
+        font-size: 1em;
+    }
+
+    .box-form-selected {
+        gap: 0.8em;
+    }
+
+    .box-auth-register {
+        justify-content: center;
+        align-items: center;
+        height: 85vh;
+    } 
+    
+    .box-login-register {
+        height: 85%;
+    }
+
+    .box-form-login-register {
+        justify-content: flex-start;
+        gap: 1em;
+    }
+
+    form label {
+        gap: 0.8em;
+        font-size: 1em;
+        width: 90%;
+    }
+
+    input {
+       padding: 0.1em;
+    }
+
+    td input[type="text"]:focus {
+        min-width: 20vh;
+    }
+
+    .bottom {
+        margin: 1em;
+    }
+
+    section {
+        width: 100%;
+        max-height: 80vh;
+        overflow-y: auto;
+        margin-top: 1em;
+    }
+
+    .box-parameter {
+        justify-content: space-between;
+        gap: 0.8em;
+        max-width: 100%;
+        margin: 0.5em;
+    }
+
+    .box-parameter > * {
+        flex: 1; /* S'assure que les éléments occupent un espace égal */
+        min-width: 50%; /* Largeur minimale pour éviter les chevauchements */
+    }
+
+    .box-parameter > *:nth-child(3) {
+        flex-basis: 100%; /* Force cet élément à occuper toute la largeur */
+    }
+
+    .box-parameter i {
+        font-size: 1.5em;
+    }
+
+    .box-navigation-parameter {
+        gap: 0.5em;
+    }
+
+    .box-navigation-parameter h2 {
+        font-size: 1em;
+    }
+
+    h2 {
+        font-size: 1em;
+    }
+
+    h3 {
+        font-size: 0.8em;
+    }
+
+    .mtp-btn {
+        width: 50%;
+    }
+
+    .profile-page {
+        flex-direction: column;
+    }
+
+    .box-profile {
+        width: 98%;
+        padding: 0.7em;
+    }
+ 
+    .box-profile strong {
+        font-size: 1.1em !important;
+    }
+
+    .box-profile p {
+        font-size: 1em;
+    }
+
+    article {
+        height: 100%;
+        padding-bottom: 0.3em;
+    }
+
+    article h2 {
+        font-size: 1.2em;
+        margin: 0.2em 0em 0.3em 0.2em;
+    }
+
+    article h3 {
+        font-size: 1em;
+        margin: 0.2em 0em 0.3em 0.5em;
+    }
+
+    #container-grid-2E-2L {
+        max-height: 90%;
+        overflow-y: auto;
+        overflow-y: hidden; 
+    }
+
+    #tow-label-one-row {
+        width: 90%;
+    }
+
+    input {
+        font-size: 0.8em;
+    }
+
+    .flexRow {
+        width: 90%;
+    }
+
+    button {
+        font-size: 0.8em !important;
+    }
+
+    .error-text {
+        padding: 5px;
+        font-size: 1em;
+        width: 90%;
+    }
+
+    table {
+        width: 90%;
+    }
+
+    table, thead, tbody, tr, th, td {
+        display: block;
+        font-size: 1em;   
+    }
+
+    thead {
+        display: none;
+    }
+
+    .thead-visible {
+        display: flex !important;
+        flex-direction: row;
+    }
+
+    td {
+        padding-left: 15vh;
+        position: relative;
+        width: 100%;
+    }
+
+    td::before {
+        display: flex;
+        align-items: center;
+        padding-left: 0.5em;
+        content: attr(data-label);
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 15vh;
+    }
+
+    td input {
+        max-width: 55%;
+        font-size: 1em;
+    }
+
+    td select {
+        width: 56%;
+        font-size: 1em;
+    }
+
+    tr {
+        margin-bottom: 1rem;
+    }
+
+    #edit-confirm button h2 {
+        font-size: 1.2em;
+    }
+
+    #edit-confirm button i {
+        font-size: 2em;
+    }
+
+    .box-quizz-return-validate {
+        gap: 0.5em;
+    }
+
+    .validate-box {
+        gap: 0.1em;
+        width: 47%;
+        font-size: 1em;
+    }
+    
+    .validate-box h2 {
+        font-size: 1em;
+    }
+
+    .box-result {
+        height: 30%;
+        width: 80%;
+    }
+
+    footer {
+        height: 10vh;
+    }
+
+}
