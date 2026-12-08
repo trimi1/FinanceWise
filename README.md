@@ -1,6 +1,8 @@
 # FinanceWise
 
-Application web de gestion financière personnelle destinée aux étudiants (projet HELMo), composée d'une API REST **Spring Boot** (`financewise-api`) et d'une interface **React + Vite** (`financewise-client`).
+**FinanceWise** est une application web dédiée à la **gestion personnelle des finances** et à l'amélioration de la **littératie financière** de ses utilisateurs. Elle permet de suivre ses dépenses quotidiennes, d'établir des budgets mensuels par catégorie, d'analyser ses économies et investissements, d'atteindre ses objectifs financiers et de se former grâce à des ressources éducatives, des simulateurs et des quiz interactifs.
+
+Ce projet a été conçu et développé dans le cadre du cours **Framework Web & Architectures logicielles** (HELMo) selon une architecture **3-tiers** composée d'une API REST **Spring Boot** (`financewise-api`) et d'une interface **React + Vite** (`financewise-client`).
 
 ---
 
@@ -14,16 +16,28 @@ FinanceWise/
 
 ---
 
+## Architecture (3-tiers)
+
+- **Présentation (UI)** : SPA React + Vite (web & responsive mobile).
+- **Logique métier (Backend API REST)** : Java 17 + Spring Boot structuré en couches :
+  - *Surface publique* : `app`, `security`, `controller`
+  - *Métier interne* : `service`, `tools`, `dto`
+  - *Infrastructure* : `infrastructure.model`, `infrastructure.repository`
+- **Persistance (Data layer)** : Microsoft SQL Server (données applicatives et logs) et Apache Derby en mémoire pour les tests locaux.
+
+---
+
 ## Fonctionnalités principales
 
-- **Authentification & sécurité** : inscription, connexion et protection des routes via JWT (`Spring Security`, `jjwt`) et contrôle d'accès par rôle (`Admin`, utilisateur standard).
-- **Tableau de bord & statistiques** : vue synthétique de l'état financier et graphiques interactifs (`Chart.js` / `react-chartjs-2`) avec conversion multi-devises.
-- **Dépenses & catégories** : gestion complète (CRUD) des dépenses et catégories personnalisées, avec tri dans les tableaux.
-- **Objectifs financiers, économies & investissements** : création et suivi d'objectifs avec dates limites et suivi de progression des dépenses liées aux catégories *Économie* et *Investissement*.
-- **Conseiller IA (Chatbot)** : assistant financier intégré via **Spring AI** (`ChatClient` compatible OpenAI API) avec rendu Markdown côté client.
-- **Quiz & ressources éducatives** : quiz sur la finance personnelle avec suivi des tentatives et ressources pédagogiques associées.
-- **Amis & permissions partagées** : ajout d'amis, gestion des permissions d'accès et mode édition collaboratif sur les dépenses.
-- **Journalisation (Logs)** : suivi des actions consultable par les administrateurs (`/log`).
+- **Authentification & sécurité** : inscription, connexion et protection des routes via JWT (`Spring Security`, `jjwt`) avec gestion de rôles (`User`, `Admin`).
+- **Suivi des dépenses & tableau de bord** : enregistrement, catégorisation, filtrage, mode édition (ajout, modification, suppression par lot), tableau de bord synthétique et graphiques en camembert (`Chart.js`) avec support multi-devises.
+- **Établissement de budgets & alertes** : définition de budgets mensuels maximum par catégorie et alertes lors de l'approche ou du dépassement d'une limite de budget.
+- **Économies & investissements** : suivi des économies et investissements liés aux catégories dédiées, avec consultation des progressions et recommandations.
+- **Objectifs financiers** : création et suivi d'objectifs (maison, voiture, fonds d'urgence, etc.) avec montant cible, date limite et recommandations.
+- **Conseiller IA (Chatbot)** : conseils personnalisés sur l'épargne et les investissements via **Spring AI** (`ChatClient`).
+- **Éducation financière** : bibliothèque de ressources (articles, vidéos, calculateurs/simulateurs financiers) et quiz interactifs pour évaluer ses connaissances.
+- **Partage entre amis & permissions** : ajout d'amis via un code secret et gestion des droits d'accès sur ses dépenses (`none`, `read`, `edit`).
+- **Journalisation (Logs)** : suivi des actions applicatives consultable par les administrateurs (`/log`).
 
 ---
 
@@ -133,3 +147,13 @@ docker compose up --build
 - **Devises** : `GET /financewise/currencies`
 - **Chatbot IA** : `POST /financewise/advices`
 - **Logs** : `GET /financewise/logs`, `GET /financewise/users/{userEmail}/logs`
+
+---
+
+## Auteurs
+
+Projet réalisé par :
+- **Alexandre Maghe** — Analyste, Développeur full-stack
+- **Mirko Manca** — Analyste, Développeur full-stack
+- **Leutrim Ahmetaj** — Analyste, Développeur full-stack
+
